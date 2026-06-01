@@ -1,0 +1,40 @@
+# Sistema de Gestión Académica
+
+Aplicación de consola en Java para administrar estudiantes, profesores, materias y calificaciones.
+
+## Tecnologías
+
+- Java 17+
+- Programación Orientada a Objetos
+
+## Estructura del proyecto
+
+```
+SistemaAcademico/
+├── Persona.java          # Clase abstracta base (herencia)
+├── Estudiante.java       # Hereda de Persona
+├── Profesor.java         # Hereda de Persona
+├── Materia.java          # Clase de materia
+├── Calificacion.java     # Clase de calificación por materia
+├── SistemaAcademico.java # Clase principal con menú
+└── README.md
+```
+
+## Conceptos aplicados
+
+- Herencia → `Estudiante` y `Profesor` extienden `Persona`
+- Polimorfismo → método `mostrarInformacion()` sobreescrito en cada clase
+- Encapsulamiento → atributos privados con getters y setters
+- ArrayList → almacenamiento dinámico de entidades
+- Menú interactivo con bucle `while`
+- Validaciones con `try-catch` e inputs obligatorios
+
+## Cómo ejecutar
+
+```bash
+# 1. Compilar todos los archivos
+javac Persona.java Calificacion.java Materia.java Profesor.java Estudiante.java SistemaAcademico.java
+
+# 2. Ejecutar
+java SistemaAcademico
+```
